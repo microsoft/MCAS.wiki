@@ -1,9 +1,10 @@
-Cloud-App-Security Module Release Notes
+Welcome to the Cloud-App-Security Module Wiki!
 
-1.2
-- Fixed ServiceName/ServiceNameNot parameters for Get-CASAlert to properly format the filters.
-- Added AppId/AppIdNot/AppName/AppNameNot aliases to functions that use "service" by default.
-- Pushed version to PSGallery
+This module is a collection of functions used to interface with your Microsoft Cloud App Security tenant. This is an open-source project designed by Microsoft employees and is not formally part of the Microsoft Cloud App Security product. There is no warranty of any kind for this module, nor is it officially supported by Microsoft.
 
-1.1
-- Launched!
+We will continue to update this wiki with release notes and more robust documentation/examples/use-cases to help users get the most from this module.
+
+We hope you find this module useful!
+
+Regards,
+Dev Team
