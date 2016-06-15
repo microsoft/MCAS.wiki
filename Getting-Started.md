@@ -23,7 +23,7 @@ If you see output like the following, then the credential is present in your ses
 
 **Go do some stuff!**
 
-Now, you can use the remaining module commands to interact with MCAS. A good first step, is to view all medium and high severity alerts by running:
+Now, you can use the remaining module cmdlets to interact with MCAS. A good first step, is to view all medium and high severity alerts by running:
 
      Get-CASAlert -Severity High,Medium
 
