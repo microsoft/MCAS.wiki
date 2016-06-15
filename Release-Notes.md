@@ -1,4 +1,3 @@
-Cloud-App-Security Module Release Notes
 
 1.2
 - Fixed ServiceName/ServiceNameNot parameters for Get-CASAlert to properly format the filters.
