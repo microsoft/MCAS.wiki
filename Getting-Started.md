@@ -21,7 +21,7 @@ If you see output like the following, then the credential is present in your ses
      contoso.portal.cloudappsecurity.com System.Security.SecureString
 
 
-**Go do some stuff!**
+**Go do some stuff with MCAS**
 
 Now, you can use the remaining module cmdlets to interact with MCAS. A good first step, is to view all medium and high severity alerts by running:
 
